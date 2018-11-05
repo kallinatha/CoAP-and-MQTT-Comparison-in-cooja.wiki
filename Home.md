@@ -5,9 +5,9 @@ Welcome to the CoAP-and-MQTT-Comparison-in-cooja wiki!
 2. Added collaborators.
 3. Discussed with the course Instructor and confirmed the assignment.
 ## Week2:(Sep-16 to Sep-21)
-1.Installed Contiki and Cooja.
-2.Performed some basic examples to understand the Simulator on sky,z1 motes.
-     a.Hello world example.
+1.Installed Contiki and Cooja.                                                  
+2.Performed some basic examples to understand the Simulator on sky,z1 motes.                                                           
+     a.Hello world example.                                                                              
      b.Client-server example with border router.
 ## Week3:(Sep-30 to Oct-06)
 1.Reading the relevant document/paper on COAP.
